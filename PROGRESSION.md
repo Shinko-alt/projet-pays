@@ -9,3 +9,5 @@ Commit(0f2b715): Ajout des 3 autres hebergement avec leurs images. Et descriptio
 Commit(ce1001f): Ajout des 3 autres hebergment et photo + adaptation du css
 
 Commit(d165c5c): Ajout du html comment y aller, avec 4 images et temps km etc..
+
+Commit(d9a2fa3): Mise à jour du style de la page acces.html et correction de la position des images
